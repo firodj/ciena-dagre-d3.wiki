@@ -62,7 +62,7 @@ var dagre = require("dagre");
 
 We use [graphlib](https://github.com/cpettitt/graphlib) to create graphs in
 dagre, so its probably worth taking a look at its
-[API](https://github.com/cpettitt/graphlib/wiki/API-Reference).
+[Graphlib API]. This version using [ciena-graphlib](/ciena-blueplanet/ciena-graphlib) instead.
 Graphlib comes bundled with dagre. In this section, we'll show you how to
 create a simple graph.
 
